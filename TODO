@@ -1,7 +1,6 @@
-# Tanix-lang Bootstrap, Self-hosting, and Future Update Roadmap
+## Phase 1: Bootstrap in another language
 
-## Phase 1: Bootstrap in Another Language
-*Write the first compiler/interpreter in an existing language (C, Python, Assembly, etc.) to get the language off the ground.*
+Write the first compiler/interpreter in an existing language (Rust & Assembly)
 
 ### Step 1: Define the Grammar
 - Data types (numbers, strings, booleans, arrays)
@@ -11,7 +10,7 @@
 - Arithmetic and logical operations
 - Built-in error handling
 
-### Step 2: Lexer (Tokenization) (1-2 weeks)
+### Step 2: Lexer (Tokenization)
 - Clean, readable syntax
 - Type inference with optional annotations  
 - Range syntax (0..10)
@@ -60,10 +59,11 @@
 ### Step 9: Documentation
 - Create comprehensive documentation in HTML, PDF, etc.
 
----
+
 
 ## Phase 2: Self-hosting
-*Rewrite the compiler in your own language. Compiler is compiled by itself.*
+
+Rewrite the compiler in our own language
 
 ### Step 1: Interpreter/Compiler 
 - Tree-walking interpreter (easier to start)
@@ -77,10 +77,11 @@
 - Runtime optimization
 - Memory usage optimization
 
----
+
 
 ## Phase 3: Future Updates
-*Use the current version of your language to build the next version. Self-sustaining cycle.*
+
+Use the current version of our language to build the next version.
 
 ### Step 1: Update Language Features
 - Add new language features, modules, and optimizations
@@ -94,18 +95,19 @@
 ### Step 4: Continuous Improvements
 - Regularly optimize compiler, runtime, and documentation
 
----
 
 ## Summary Table
 
-| Step                        | Modules/Features                                                                                                      |
+| Step                        | Modules/Features                                                                                                     |
 |-----------------------------|----------------------------------------------------------------------------------------------------------------------|
 | Define Grammar              | Data types, Variables, Control flow, Structs/Objects, Arithmetic/Logical ops, Error handling                         |
-| Lexer                       | Syntax, Type inference, Range, Comments, Pattern matching                                                           |
+| Lexer                       | Syntax, Type inference, Range, Comments, Pattern matching                                                            |
 | Parser                      | AST generation                                                                                                       |
 | Semantic Analysis           | Type system, Type checking, Scope, Functions, Pattern matching, Structs/Objects, Standard Library signature/type def |
 | Interpreter/Compiler        | Interpreter, Bytecode/VM, Error messages                                                                             |
 | Standard Library            | Built-ins, Functions, File I/O, Networking, String/Math, Modules, Package manager integration                        |
 | Programming Environment     | IDE integration, Playground, Shell                                                                                   |
-| Optimization                | LLVM, JIT, GPU, Distributed computing, GC, Concurrency                                                              |
+| Optimization                | LLVM, JIT, GPU, Distributed computing, GC, Concurrency                                                               |
 | Documentation               | Comprehensive docs                                                                                                   |
+
+
